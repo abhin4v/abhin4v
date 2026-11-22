@@ -13,6 +13,7 @@ I am Abhinav Sarkar. I'm a software engineer currently living in Bangalore, Indi
 
 # Latest blog posts and notes
 <!-- BLOG-POST-LIST:START -->
+ - <code>Nov 21 2026</code> [Where You At?](https://abhinavsarkar.net/notes/2026-where-you-at/?mtm_campaign=feed) 
  - <code>Nov 11 2026</code> [A Sticky Table of Contents Sidebar for Articles](https://abhinavsarkar.net/notes/2026-sticky-toc-sidebar/?mtm_campaign=feed) 
  - <code>Nov 08 2026</code> [Apps I Use &lpar;2026&rpar;](https://abhinavsarkar.net/notes/2026-default-apps/?mtm_campaign=feed) 
  - <code>Nov 01 2026</code> [Bengaluru Book Giveaway](https://abhinavsarkar.net/notes/2026-book-giveaway/?mtm_campaign=feed) 
@@ -21,5 +22,4 @@ I am Abhinav Sarkar. I'm a software engineer currently living in Bangalore, Indi
  - <code>Oct 17 2026</code> [On Giving Up](https://abhinavsarkar.net/notes/2026-giving-up/?mtm_campaign=feed) 
  - <code>Oct 14 2026</code> [Signs of the Times](https://abhinavsarkar.net/notes/2026-signs/?mtm_campaign=feed) 
  - <code>Oct 06 2026</code> [A Day in My Life](https://abhinavsarkar.net/notes/2026-day-in-life/?mtm_campaign=feed) 
- - <code>Oct 03 2026</code> [My Impossible Bucket List](https://abhinavsarkar.net/notes/2026-impossible-bucket-list/?mtm_campaign=feed) 
- - <code>Sep 30 2026</code> [Customizing Miniflux: Sorting by Signal](https://abhinavsarkar.net/notes/2026-miniflux-signal-sorting/?mtm_campaign=feed) <!-- BLOG-POST-LIST:END -->
+ - <code>Oct 03 2026</code> [My Impossible Bucket List](https://abhinavsarkar.net/notes/2026-impossible-bucket-list/?mtm_campaign=feed) <!-- BLOG-POST-LIST:END -->
