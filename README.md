@@ -15,11 +15,11 @@ I am Abhinav Sarkar. I'm a software engineer currently living in Bangalore, Indi
 <!-- BLOG-POST-LIST:START -->
  - <code>Dec 14 2026</code> [Spam Poetry](https://abhinavsarkar.net/notes/2026-spam-poetry/?mtm_campaign=feed) 
  - <code>Dec 10 2026</code> [My Coffee Journey](https://abhinavsarkar.net/notes/2026-coffee/?mtm_campaign=feed) 
+ - <code>Dec 05 2026</code> [Blue palm](https://abhinavsarkar.net/photography/#photo-117731361703746691) 
  - <code>Nov 21 2026</code> [Where You At?](https://abhinavsarkar.net/notes/2026-where-you-at/?mtm_campaign=feed) 
  - <code>Nov 11 2026</code> [A Sticky Table of Contents Sidebar for Articles](https://abhinavsarkar.net/notes/2026-sticky-toc-sidebar/?mtm_campaign=feed) 
  - <code>Nov 08 2026</code> [Apps I Use &lpar;2026&rpar;](https://abhinavsarkar.net/notes/2026-default-apps/?mtm_campaign=feed) 
+ - <code>Nov 04 2026</code> [Late to work](https://abhinavsarkar.net/photography/#photo-117556091233038406) 
  - <code>Nov 01 2026</code> [Bengaluru Book Giveaway](https://abhinavsarkar.net/notes/2026-book-giveaway/?mtm_campaign=feed) 
  - <code>Oct 31 2026</code> [An LC-3 Disassembler in Haskell](https://abhinavsarkar.net/posts/lc3-disassembler/?mtm_campaign=feed) 
- - <code>Oct 25 2026</code> [Extending BlogShake with Per-Tag Atom Feeds](https://abhin4v.github.io/shake-blog/posts/2026-10-25-extending-blogshake-tag-feeds/) 
- - <code>Oct 17 2026</code> [On Giving Up](https://abhinavsarkar.net/notes/2026-giving-up/?mtm_campaign=feed) 
- - <code>Oct 14 2026</code> [Signs of the Times](https://abhinavsarkar.net/notes/2026-signs/?mtm_campaign=feed) <!-- BLOG-POST-LIST:END -->
+ - <code>Oct 25 2026</code> [Blue horizon](https://abhinavsarkar.net/photography/#photo-117501807905838320) <!-- BLOG-POST-LIST:END -->
