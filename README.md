@@ -13,6 +13,7 @@ I am Abhinav Sarkar. I'm a software engineer currently living in Bangalore, Indi
 
 # Latest blog posts and notes
 <!-- BLOG-POST-LIST:START -->
+ - <code>Dec 19 2026</code> [2026 in Photos](https://abhinavsarkar.net/notes/2026-year-in-photos/?mtm_campaign=feed) 
  - <code>Dec 14 2026</code> [Spam Poetry](https://abhinavsarkar.net/notes/2026-spam-poetry/?mtm_campaign=feed) 
  - <code>Dec 10 2026</code> [My Coffee Journey](https://abhinavsarkar.net/notes/2026-coffee/?mtm_campaign=feed) 
  - <code>Dec 05 2026</code> [Blue palm](https://abhinavsarkar.net/photography/#photo-117731361703746691) 
@@ -21,5 +22,4 @@ I am Abhinav Sarkar. I'm a software engineer currently living in Bangalore, Indi
  - <code>Nov 08 2026</code> [Apps I Use &lpar;2026&rpar;](https://abhinavsarkar.net/notes/2026-default-apps/?mtm_campaign=feed) 
  - <code>Nov 04 2026</code> [Late to work](https://abhinavsarkar.net/photography/#photo-117556091233038406) 
  - <code>Nov 01 2026</code> [Bengaluru Book Giveaway](https://abhinavsarkar.net/notes/2026-book-giveaway/?mtm_campaign=feed) 
- - <code>Oct 31 2026</code> [An LC-3 Disassembler in Haskell](https://abhinavsarkar.net/posts/lc3-disassembler/?mtm_campaign=feed) 
- - <code>Oct 25 2026</code> [Blue horizon](https://abhinavsarkar.net/photography/#photo-117501807905838320) <!-- BLOG-POST-LIST:END -->
+ - <code>Oct 31 2026</code> [An LC-3 Disassembler in Haskell](https://abhinavsarkar.net/posts/lc3-disassembler/?mtm_campaign=feed) <!-- BLOG-POST-LIST:END -->
