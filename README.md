@@ -13,6 +13,7 @@ I am Abhinav Sarkar. I'm a software engineer currently living in Bangalore, Indi
 
 # Latest blog posts and notes
 <!-- BLOG-POST-LIST:START -->
+ - <code>Dec 22 2026</code> [Playlist: 2026 Favourites](https://abhinavsarkar.net/notes/2026-playlist-favourites/?mtm_campaign=feed) 
  - <code>Dec 20 2026</code> [Working on My Website in 2026](https://abhinavsarkar.net/notes/2026-website-work/?mtm_campaign=feed) 
  - <code>Dec 19 2026</code> [2026 in Photos](https://abhinavsarkar.net/notes/2026-year-in-photos/?mtm_campaign=feed) 
  - <code>Dec 14 2026</code> [Spam Poetry](https://abhinavsarkar.net/notes/2026-spam-poetry/?mtm_campaign=feed) 
@@ -21,5 +22,4 @@ I am Abhinav Sarkar. I'm a software engineer currently living in Bangalore, Indi
  - <code>Nov 21 2026</code> [Where You At?](https://abhinavsarkar.net/notes/2026-where-you-at/?mtm_campaign=feed) 
  - <code>Nov 11 2026</code> [A Sticky Table of Contents Sidebar for Articles](https://abhinavsarkar.net/notes/2026-sticky-toc-sidebar/?mtm_campaign=feed) 
  - <code>Nov 08 2026</code> [Apps I Use &lpar;2026&rpar;](https://abhinavsarkar.net/notes/2026-default-apps/?mtm_campaign=feed) 
- - <code>Nov 04 2026</code> [Late to work](https://abhinavsarkar.net/photography/#photo-117556091233038406) 
- - <code>Nov 01 2026</code> [Bengaluru Book Giveaway](https://abhinavsarkar.net/notes/2026-book-giveaway/?mtm_campaign=feed) <!-- BLOG-POST-LIST:END -->
+ - <code>Nov 04 2026</code> [Late to work](https://abhinavsarkar.net/photography/#photo-117556091233038406) <!-- BLOG-POST-LIST:END -->
